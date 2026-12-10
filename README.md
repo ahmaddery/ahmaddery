@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ahmad Deri Pratama</h1>
-<h3 align="center">Hello, my name is Ahmad Deri Pratama, I am a fullstack web developer from Lubuklinggau, South Sumatra, Indonesia. I really love the world of programming, especially web development.</h3>
+<h3 align="center">Hello, my name is Ahmad Deri Pratama, I am a fullstack web developer from South Sumatra, Indonesia. I really love the world of programming, especially web development.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmaddery&label=Profile%20views&color=0e75b6&style=flat" alt="ahmaddery" /> </p>
 
