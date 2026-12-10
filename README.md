@@ -9,7 +9,7 @@
 
 - 📝 I regularly write articles on [https://ahmaddery.com/](https://ahmaddery.com/)
 
-- 📫 How to reach me **ahmadderi880@gmail.com**
+- 📫 How to reach me 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
